@@ -1,0 +1,2 @@
+# ghina
+## project notes
